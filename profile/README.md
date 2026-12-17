@@ -43,11 +43,11 @@ Many of our repos don't have licenses. Please create an issue if you need one, a
 
 ### Tournaments we'll participate in this year
 
-- [ ] [Canadian Academy VEX V5 Robotics Competition 2026
+- [x] [Canadian Academy VEX V5 Robotics Competition 2026
 Override™](https://www.robotevents.com/robot-competitions/vex-robotics-competition/RE-V5RC-25-1764.html) (Canadian Academy, Hyogo)
-- [ ] [2027 ASIJ VEX Robotics Tournament V5 High School](https://www.robotevents.com/robot-competitions/vex-robotics-competition/RE-V5RC-25-0442.html) (American School in Japan)
+- [ ] [2027 ASIJ VEX Robotics Tournament V5 High School](https://www.robotevents.com/robot-competitions/vex-robotics-competition/RE-V5RC-25-0442.html) (American School in Japan, Tokyo)
 - [ ] [2027 CAJ VEX V5 (HS) Tournament](https://www.robotevents.com/robot-competitions/vex-robotics-competition/RE-V5RC-25-1904.html) (Christian Academy in Japan, Tokyo)
-- [ ] [Japan V5RC HS National Championship](https://www.robotevents.com/robot-competitions/vex-robotics-competition/RE-V5RC-25-0387.html) (青少年 STEM 教育振興会, Tokyo)
+- [ ] [Japan V5RC HS National Championship](https://www.robotevents.com/robot-competitions/vex-robotics-competition/RE-V5RC-25-0387.html) (青少年 STEM 教育振興会, Tokyo) _(As of 2026-12-17, 99484J has officially qualified.)
 
 It is possible we will qualify for VEX Worlds as well. In that case, we will send one team to attend.
 
@@ -55,17 +55,22 @@ It is possible we will qualify for VEX Worlds as well. In that case, we will sen
 
 <table>
       <tr>
-            <td colspan="2" align="center"><i>Tooling and libraries</i></td>
+            <td colspan="2" align="center"><i>2026-27</i></td>
       </tr>
       <tr>
-            <td colspan="2">
-                We maintain <b><a href="https://github.com/zabackary/vexmason"><code>vexmason</code></a></b>, the comprehensive build system for VEX V5 Python, letting you modularize and refactor your code into maintainable and modern OOP Python classes and files while staying within the V5 ecosystem.<br>
-                <b><i><a href="https://github.com/zabackary/vexmason/#Installation">Try it out now.</a></i></b>
+            <td colspan="2" align="center">
+              <p><b>99484J</b></p>
+              <p><a href="https://github.com/doxa-robotics/2026-27-teamj">doxa-robotics/2026-27-teamj</a></p>
             </td>
       </tr>
       <tr>
-            <td colspan="2">
-                We use and write a library called <b><a href="https://github.com/doxa-robotics/libdoxa"><code>libdoxa</code></a></b> which contains logic for various control systems, including PID, pure pursuit, and (soon) feed forward.
+            <td>
+              <p><b>99484B</b></p>
+              <p><a href="https://github.com/doxa-robotics/2026-27-teama">doxa-robotics/2026-27-teama</a></p>
+            </td>
+            <td>
+              <p><b>99484J</b></p>
+              <p><a href="https://github.com/doxa-robotics/2026-27-teamc">doxa-robotics/2026-27-teamc</a></p>
             </td>
       </tr>
       <tr>
@@ -80,11 +85,11 @@ It is possible we will qualify for VEX Worlds as well. In that case, we will sen
       <tr>
             <td>
               <p><b>99484B</b></p>
-              <p><i>Coming soon!</i></p>
+              <p><a href="https://github.com/doxa-robotics/2025-26-teamc">doxa-robotics/2025-26-teamc</a></p>
             </td>
             <td>
               <p><b>99484J</b></p>
-              <p><i>Coming soon!</i></p>
+              <p><a href="https://github.com/doxa-robotics/2025-26-teamj">doxa-robotics/2025-26-teamj</a></p>
             </td>
       </tr>
       <tr>
