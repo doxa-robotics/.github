@@ -44,10 +44,10 @@ Many of our repos don't have licenses. Please create an issue if you need one, a
 ### Tournaments we'll participate in this year
 
 - [x] [Canadian Academy VEX V5 Robotics Competition 2026
-Override™](https://www.robotevents.com/robot-competitions/vex-robotics-competition/RE-V5RC-25-1764.html) (Canadian Academy, Hyogo)
-- [ ] [2027 ASIJ VEX Robotics Tournament V5 High School](https://www.robotevents.com/robot-competitions/vex-robotics-competition/RE-V5RC-25-0442.html) (American School in Japan, Tokyo)
-- [ ] [2027 CAJ VEX V5 (HS) Tournament](https://www.robotevents.com/robot-competitions/vex-robotics-competition/RE-V5RC-25-1904.html) (Christian Academy in Japan, Tokyo)
-- [ ] [Japan V5RC HS National Championship](https://www.robotevents.com/robot-competitions/vex-robotics-competition/RE-V5RC-25-0387.html) (青少年 STEM 教育振興会, Tokyo) _(As of 2026-12-17, 99484J has officially qualified.)_
+Override™](https://events.vex.com/robot-competitions/vex-robotics-competition/VE-V5-26-65941.html) (Canadian Academy, Hyogo)
+- [ ] [2027 ASIJ VEX Robotics Tournament V5 High School](https://events.vex.com/robot-competitions/vex-robotics-competition/RE-V5RC-26-4503.html) (American School in Japan, Tokyo)
+- [ ] [2027 CAJ VEX V5 (HS) Tournament](https://events.vex.com/robot-competitions/vex-robotics-competition/VE-V5-26-66114.html) (Christian Academy in Japan, Tokyo)
+- [ ] [Japan V5RC HS National Championship](https://events.vex.com/robot-competitions/vex-robotics-competition/RE-V5RC-26-4765.html) (青少年 STEM 教育振興会, Tokyo) _(As of 2026-12-17, 99484J has officially qualified.)_
 
 It is possible we will qualify for VEX Worlds as well. In that case, we will send one team to attend.
 
